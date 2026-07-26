@@ -1,0 +1,25 @@
+﻿node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.DS_Store
+.env
+.env.*
+
+# Local runtime data may contain private diary entries and screenshots.
+captures/
+exports/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
